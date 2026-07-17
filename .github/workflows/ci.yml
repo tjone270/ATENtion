@@ -20,7 +20,7 @@ jobs:
 
       # A recent SDK is required to build the .slnx solution format.
       - name: Set up .NET SDK
-        uses: actions/setup-dotnet@v4
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '9.0.x'
 
